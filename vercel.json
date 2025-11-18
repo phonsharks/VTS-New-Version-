@@ -1,0 +1,11 @@
+{
+  "buildCommand": "next build",
+  "installCommand": "yarn install",
+  "framework": "nextjs",
+  "regions": ["fra1"],
+  "env": {
+    "NEXTAUTH_URL": "",
+    "NEXTAUTH_SECRET": "",
+    "MONGODB_URI": ""
+  }
+} 
